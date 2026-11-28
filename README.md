@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
   <a href="https://www.npmjs.com/package/usdc"><img src="https://img.shields.io/npm/v/usdc?style=for-the-badge&logo=npm" alt="npm" /></a>
-  <a href="https://github.com/anypay/usdc"><img src="https://img.shields.io/badge/TypeScript-SDK-00AB55?style=for-the-badge&labelColor=161C24&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="https://github.com/anypay/usdc"><img src="https://img.shields.io/badge/TypeScript-SDK-0077C0?style=for-the-badge&labelColor=161616&logo=typescript&logoColor=white" alt="TypeScript" /></a>
 </p>
 
 <p align="center">
@@ -227,6 +227,6 @@ For clarity, contributors and users should request that a formal `LICENSE` file 
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
