@@ -44,7 +44,7 @@
     "read": "^2.0.0",
     "stellar-sdk": "^10.4.1",
     "text-encoding": "^0.7.0",
-    "tronweb": "^5.1.0",
+    "tronweb": "^6.5.2",
     "web3": "^1.9.0"
   },
   "devDependencies": {
