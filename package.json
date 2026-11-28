@@ -32,7 +32,7 @@
     "chai": "^4.3.7",
     "chai-as-promised": "^7.1.1",
     "commander": "^10.0.0",
-    "delay": "^5.0.0",
+    "delay": "^7.0.0",
     "dotenv": "^16.0.3",
     "ethereum-waffle": "^4.0.10",
     "ethers": "^5.7.2",
